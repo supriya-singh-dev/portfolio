@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supriya Singh | Data Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1020;--surface:#131A30;--ink:#EEF2FF;--muted:#A3AECB;--line:#26304F;--brand:#7C9CFF;--brand2:#5EE0C8;--onbrand:#0B1020;--navbg:rgba(11,16,32,.92);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F5F7FC;--surface:#FFFFFF;--ink:#101933;--muted:#53607F;--line:#DCE2F0;--brand:#2D52E0;--brand2:#0A8F7A;--onbrand:#FFFFFF;--navbg:rgba(245,247,252,.94);color-scheme:light}}
+:root[data-theme="light"]{--bg:#F5F7FC;--surface:#FFFFFF;--ink:#101933;--muted:#53607F;--line:#DCE2F0;--brand:#2D52E0;--brand2:#0A8F7A;--onbrand:#FFFFFF;--navbg:rgba(245,247,252,.94);color-scheme:light}
+html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.65}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2}
+a{color:var(--brand);font-weight:500}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--brand2);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navbg);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navbg);z-index:21}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:22px;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--muted);font-size:16.5px}
+nav ul a:hover{color:var(--brand)}
+.btn{display:inline-block;padding:12px 24px;border:1.5px solid var(--brand);border-radius:10px;text-decoration:none;font-weight:600;color:var(--brand)}
+.btn.main{background:var(--brand);color:var(--onbrand)}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 16px;font-size:16px;color:var(--muted)}
+.badge i{width:10px;height:10px;border-radius:50%;background:var(--brand2);display:block}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:64px 0 48px}
+h1{font-size:clamp(42px,7vw,68px);font-weight:800;margin:20px 0 8px}
+.role{font-family:Sora,sans-serif;font-size:clamp(22px,3vw,28px);font-weight:600;color:var(--brand2);margin-bottom:18px}
+.lede{color:var(--muted);max-width:32em;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.photo{justify-self:center;width:min(340px,80vw);aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--surface);border:2px solid var(--brand);display:flex;align-items:center;justify-content:center}
+.photo{position:relative}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.photo span{font-family:Sora,sans-serif;font-weight:800;font-size:88px;color:var(--brand)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:8px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat b{display:block;font-family:Sora,sans-serif;font-size:32px;color:var(--brand)}
+.stat span{color:var(--muted);font-size:16.5px}
+section{padding:72px 0 0}
+.tag{color:var(--brand2);font-weight:600;font-size:17px;margin-bottom:8px}
+h2{font-size:clamp(28px,4.2vw,38px);margin-bottom:28px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.ico{font-size:30px;line-height:1;margin-bottom:12px}
+h3{font-size:21px;margin-bottom:10px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);color:var(--ink);font-size:15.5px;padding:4px 12px;border-radius:999px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.about p{color:var(--muted);margin:0 0 16px}
+.info{display:grid;gap:12px;font-size:17px}
+.info div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.info span{color:var(--muted)}
+.job{padding:0 0 32px 26px;border-left:2px solid var(--line);position:relative}
+.job::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--brand2)}
+.when{color:var(--brand2);font-size:16.5px;font-weight:600;margin-bottom:4px}
+.job p,.job li{color:var(--muted)}
+.job ul{margin:6px 0 0;padding-left:22px}
+.edu{display:flex;gap:18px;align-items:flex-start}
+.edu .deg{font-family:Sora,sans-serif;font-weight:800;color:var(--brand);font-size:22px;min-width:64px}
+.contact{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.contact a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 22px;text-decoration:none;color:var(--ink)}
+.contact a span{display:block;color:var(--muted);font-weight:400;font-size:16px}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:16px}
+@media (max-width:800px){.hero,.about{grid-template-columns:1fr}.photo{order:-1}.hero{padding-top:36px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#home">SS.</a>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn main" href="mailto:supriyasingh8168@gmail.com">Hire Me</a>
+</div></nav>
+
+<main class="wrap" id="home">
+<div class="hero">
+<div>
+<span class="badge"><i></i>Available for opportunities</span>
+<h1>Supriya Singh</h1>
+<div class="role">Data Analyst</div>
+<p class="lede">Turning raw data into clear answers with <b>Python</b>, <b>SQL</b> and <b>dashboards</b>. I also build ML APIs and RAG chatbots, from idea to deployment.</p>
+<div class="btns"><a class="btn main" href="#projects">View My Work</a><a class="btn" href="#contact">Get In Touch</a></div>
+</div>
+<div class="photo" id="photo"><span aria-label="Supriya Singh">SS</span><img src="profile.jpg" alt="Supriya Singh" onerror="this.remove()"></div>
+</div>
+
+<div class="stats">
+<div class="stat"><b>98.07%</b><span>Fraud detection model accuracy</span></div>
+<div class="stat"><b>4+</b><span>Client websites delivered</span></div>
+<div class="stat"><b>1 yr</b><span>Trainee at HERE Technologies</span></div>
+<div class="stat"><b>8.22</b><span>B.Sc. IT CGPA</span></div>
+</div>
+
+<section id="about">
+<div class="tag">About Me</div>
+<h2>From Data to Decisions</h2>
+<div class="about">
+<div>
+<p>I’m a data professional with a B.Sc. in Information Technology from the University of Mumbai and a year of on-site experience at HERE Technologies. I enjoy the full path from messy data to a clear dashboard or a working API.</p>
+<p>My projects cover SQL and Streamlit dashboards, machine learning models served through FastAPI and Docker, and retrieval-augmented chatbots built with LangChain.</p>
+<p>I have also delivered 4+ websites as a freelance WordPress developer, which taught me to understand what a client really needs and to communicate it clearly.</p>
+</div>
+<div class="card info">
+<div><span>Location</span>Mumbai, India</div>
+<div><span>Email</span><a href="mailto:supriyasingh8168@gmail.com">Email me</a></div>
+<div><span>LinkedIn</span><a href="https://linkedin.com/in/supriya-singh-ml">supriya-singh-ml</a></div>
+<div><span>GitHub</span><a href="https://github.com/supriya-singh-dev">supriya-singh-dev</a></div>
+<div><span>Status</span>Open to opportunities</div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="tag">Technical Skills</div>
+<h2>My Tech Stack</h2>
+<div class="grid">
+<div class="card"><div class="ico">🐍</div><h3>Programming and Data</h3><ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>SQL</li><li>MySQL</li><li>Excel</li><li>Git</li></ul></div>
+<div class="card"><div class="ico">📊</div><h3>Analytics and BI</h3><ul class="chips"><li>Power BI</li><li>Streamlit</li><li>Data cleaning</li><li>EDA</li></ul></div>
+<div class="card"><div class="ico">🤖</div><h3>ML and GenAI</h3><ul class="chips"><li>scikit-learn</li><li>LangChain</li><li>RAG</li><li>Groq LLaMA3</li></ul></div>
+<div class="card"><div class="ico">⚙️</div><h3>Backend and Deployment</h3><ul class="chips"><li>FastAPI</li><li>Docker</li><li>REST APIs</li><li>Streamlit Cloud</li></ul></div>
+<div class="card"><div class="ico">🌐</div><h3>Web</h3><ul class="chips"><li>WordPress</li><li>Plugins</li><li>Client sites</li></ul></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="tag">Work Experience</div>
+<h2>Career Journey</h2>
+<div class="job">
+<div class="when">Feb 2026 – Aug 2026 | Self-employed</div>
+<h3>Freelance WordPress Developer</h3>
+<ul>
+<li>Delivered 4+ client websites end to end, covering design, content, plugin integration and client communication.</li>
+<li><a href="https://agentmeganramirez.com">agentmeganramirez.com</a> (real estate)</li>
+<li><a href="https://newenglandautocare.com">newenglandautocare.com</a> (car detailing)</li>
+<li><a href="https://creativashn.com">creativashn.com</a> (architecture and construction)</li>
+</ul>
+</div>
+<div class="job">
+<div class="when">Feb 2025 – Feb 2026 | HERE Technologies, Mumbai</div>
+<h3>Trainee</h3>
+<p>One year of on-site training at a mapping and location technology company.</p>
+</div>
+</section>
+
+<section id="projects">
+<div class="tag">Portfolio</div>
+<h2>Projects I’ve Built</h2>
+<div class="grid">
+<article class="card"><div class="ico">📊</div><h3>Olist Sales Analysis Dashboard</h3><p>Interactive dashboard on Brazilian e-commerce data. Shows total orders and revenue, the monthly sales trend, the top 10 categories and order status, powered by MySQL queries.</p><ul class="chips"><li>Python</li><li>MySQL</li><li>SQLAlchemy</li><li>Pandas</li><li>Streamlit</li></ul></article>
+<article class="card"><div class="ico">🛡️</div><h3>Job Fraud Detection</h3><p>Classifier that flags fake job postings with 98.07% accuracy, served as a Dockerised REST API.</p><ul class="chips"><li>scikit-learn</li><li>FastAPI</li><li>Docker</li></ul></article>
+<article class="card"><div class="ico">💬</div><h3>RAG PDF Chatbot</h3><p>Ask questions about any uploaded PDF. Answers come from the document using retrieval-augmented generation. Live on Streamlit Cloud.</p><ul class="chips"><li>LangChain</li><li>Groq LLaMA3</li><li>Streamlit</li></ul></article>
+<article class="card"><div class="ico">🏠</div><h3>House Price Prediction</h3><p>Regression model that predicts house prices from property features, from data cleaning to evaluation.</p><ul class="chips"><li>Python</li><li>Pandas</li><li>scikit-learn</li></ul></article>
+</div>
+<p style="margin-top:20px"><a href="https://github.com/supriya-singh-dev">See all repositories on GitHub</a></p>
+</section>
+
+<section id="education">
+<div class="tag">Education</div>
+<h2>Academic Background</h2>
+<div class="grid">
+<div class="card edu"><div class="deg">B.Sc.</div><div><h3>B.Sc. Information Technology</h3><p>University of Mumbai<br>CGPA 8.22</p></div></div>
+<div class="card"><h3>Certificates</h3><ul class="chips"><li>Python Full Stack, QSpiders</li><li>Power BI, Simplilearn</li><li>UiPath Automation Development</li><li>AWS SAA (Udemy course)</li><li>Azure AZ-900 (Udemy course)</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="tag">Let’s Talk</div>
+<h2>Let’s Build Something Together</h2>
+<p style="color:var(--muted);margin:0 0 24px">I’m open to Data Analyst and Business Analyst roles in Mumbai.</p>
+<div class="contact">
+<a href="mailto:supriyasingh8168@gmail.com"><span>Email</span>supriyasingh8168@gmail.com</a>
+<a href="https://linkedin.com/in/supriya-singh-ml"><span>LinkedIn</span>linkedin.com/in/supriya-singh-ml</a>
+<a href="https://github.com/supriya-singh-dev"><span>GitHub</span>github.com/supriya-singh-dev</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap">SS. | © 2026 Supriya Singh | Data Analyst | Mumbai, India</div></footer>
+</body>
+</html>
